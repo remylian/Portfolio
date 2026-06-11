@@ -1,4 +1,5 @@
 import { useRef } from "react";
+
 import type { Project } from "../../data/projects";
 import ProjectDeck from "../projects/ProjectDeck";
 import InfoNote from "../info/InfoNote";
@@ -24,14 +25,13 @@ export default function ProjectsSection({
 
   function handleProjectInfo(project: Project) {
     onDisplay({
-      title: project.title,
-      content: project.shortDescription,
+      title: project.infoTitle,
+      content: project.infoContent,
     });
   }
 
   return (
     <section className="container-page pb-24">
-      {/* left aligned stack */}
       <div className="flex flex-col items-start">
         <div className="pt-6">
           <ProjectDeck onInfo={handleProjectInfo} />

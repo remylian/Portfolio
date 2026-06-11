@@ -38,12 +38,12 @@ export const projects: readonly Project[] = [
     theme: "link-1",
 
     shortDescription:
-      "A responsive storefront UI with clean layout and styling (placeholder).",
+      "A responsive storefront for outdoor jackets, built as an early HTML and CSS course assignment with focus on layout, structure, and clear product presentation.",
 
     imageSrc: "/assets/rainydays-logo.svg",
-    imageAlt: "Rainy Days project image",
+    imageAlt: "Rainydays project logo",
     imageCaption:
-      "Rainy Days — placeholder caption (replace with a real screenshot caption).",
+      "Rainydays — responsive storefront concept for outdoor jackets.",
 
     logoSrc: "/assets/rainydays-logo.svg",
     logoAlt: "Rainydays logo",
@@ -62,7 +62,21 @@ export const projects: readonly Project[] = [
 
     infoTitle: "Rainydays",
     infoContent:
-      "An online shop for outdoor jackets.\n\nFocus: layout, structure, and a clear product presentation.",
+      "Rainydays was my first course project: a responsive storefront for an outdoor jacket brand.\n\n" +
+      "What I built:\n" +
+      "- A multi-page storefront structure\n" +
+      "- Product-focused pages with clear calls to action\n" +
+      "- Responsive layouts for desktop and mobile screens\n" +
+      "- Consistent use of typography, spacing, and visual hierarchy\n" +
+      "- A simple brand direction aimed at active outdoor users\n\n" +
+      "Focus and approach:\n" +
+      "The goal was to practice building a clean, structured website using HTML and CSS. I focused on making the pages easy to understand, keeping the product presentation clear, and creating a visual style that matched the outdoor clothing concept.\n\n" +
+      "Challenges and solutions:\n" +
+      "The biggest challenge was learning how to keep layout, spacing, and responsiveness consistent across several pages. I solved this by reusing patterns, thinking more carefully about page structure, and testing the design at different screen sizes.\n\n" +
+      "What I learned:\n" +
+      "This project helped me understand the importance of semantic HTML, consistent layout rules, and simple responsive design. It also gave me practice turning a visual idea into a working website.\n\n" +
+      "What I would improve next:\n" +
+      "If I were to continue improving Rainydays, I would add stronger product card components, improve accessibility, replace placeholder visuals with stronger product photography, and modernize the code structure.",
   },
   {
     id: 2,
@@ -70,7 +84,7 @@ export const projects: readonly Project[] = [
     theme: "link-2",
 
     shortDescription:
-      "A D&D-inspired tavern concept site blending fantasy theming with modern frontend architecture.",
+      "Adventurer’s Alehouse is a themed blog-style website inspired by fantasy taverns, tabletop roleplaying, and D&D-style storytelling.",
 
     imageSrc: "/assets/alehouse-hero.png",
     imageAlt: "Adventurer's Alehouse homepage hero section",
@@ -94,7 +108,21 @@ export const projects: readonly Project[] = [
 
     infoTitle: "Adventurer’s Alehouse",
     infoContent:
-      "A themed blog-style site.\n\nFocus: content structure and cohesive visual identity.",
+      "Adventurer’s Alehouse was my first-year Exam project, and is a themed blog-style website inspired by fantasy taverns, tabletop roleplaying, and D&D-style storytelling.\n\n" +
+      "What I built:\n" +
+      "- A themed homepage with a clear visual identity\n" +
+      "- Blog-style content structure\n" +
+      "- A design direction built around fantasy atmosphere\n" +
+      "- Responsive page layouts\n" +
+      "- Navigation and page sections designed to support exploration\n\n" +
+      "Focus and approach:\n" +
+      "The main focus was combining content structure with personality. I wanted the site to feel more memorable than a standard blog while still keeping it understandable and usable.\n\n" +
+      "Challenges and solutions:\n" +
+      "The biggest challenge was balancing style and readability. A fantasy-themed site can easily become too decorative, so I focused on keeping the structure clear while using visuals, naming, and atmosphere to create personality.\n\n" +
+      "What I learned:\n" +
+      "This project taught me a lot about matching design decisions to a concept. I became more aware of how typography, imagery, layout, and tone all contribute to the user’s first impression.\n\n" +
+      "What I would improve next:\n" +
+      "If I were to revisit the project, I would refine the article layout, improve accessibility and contrast in some areas, and rebuild parts of the site with a more modern component-based structure.",
   },
   {
     id: 3,
@@ -102,12 +130,12 @@ export const projects: readonly Project[] = [
     theme: "link-3",
 
     shortDescription:
-      "A responsive community museum site focused on accessibility, structure, and clear content hierarchy.",
+      "A responsive museum website focused on accessibility, navigation, and presenting educational content clearly for families and young visitors.",
 
     imageSrc: "/assets/community-museum-hero.png",
-    imageAlt: "Community Museum homepage showcasing exhibitions",
+    imageAlt: "Community Science Museum homepage showcasing exhibitions",
     imageCaption:
-      "Community Museum — responsive layout built with accessibility in focus.",
+      "Community Science Museum — responsive layout built with accessibility and clear navigation in focus.",
 
     logoSrc: "/assets/logo-final.svg",
     logoAlt: "Community Science Museum logo",
@@ -126,24 +154,37 @@ export const projects: readonly Project[] = [
 
     infoTitle: "Community Science Museum",
     infoContent:
-      "A semester project.\n\nFocus: accessibility, responsive design, and navigation.",
+      "Community Science Museum was a semester project focused on creating an accessible, informative website for a family-friendly science museum.\n\n" +
+      "What I built:\n" +
+      "- A responsive multi-page museum website\n" +
+      "- Pages for exhibitions, visitor information, and educational content\n" +
+      "- Navigation designed around clear user journeys\n" +
+      "- Layouts aimed at families, children, and school visitors\n" +
+      "- A visual identity that supports curiosity and learning\n\n" +
+      "Focus and approach:\n" +
+      "The goal was to present information in a way that felt approachable, organized, and easy to navigate. I focused on clear page hierarchy, readable content sections, and making practical visitor information easy to find.\n\n" +
+      "Challenges and solutions:\n" +
+      "The main challenge was organizing a lot of information without overwhelming the user. I solved this by breaking the site into clear sections and using consistent layouts so users could quickly understand where they were and what to do next.\n\n" +
+      "What I learned:\n" +
+      "This project strengthened my understanding of accessibility, responsive design, and content hierarchy. It also helped me think more like a user: what information matters first, what needs to be easy to find, and how design can reduce confusion.\n\n" +
+      "What I would improve next:\n" +
+      "If I continued the project, I would improve the visual polish, add stronger accessibility testing, refine the mobile navigation, and create more reusable layout patterns.",
   },
-
   {
     id: 4,
-    title: "JavaScript Frameworks",
-    theme: "link-2",
+    title: "Holidaze",
+    theme: "link-1",
 
     shortDescription:
-      "A React + Vite webshop with product listing, cart flow, checkout, and a validated contact form for polished UX.",
+      "A full React + TypeScript accommodation booking app with customer booking flow, venue manager tools, authentication, and API-driven data.",
 
-    imageSrc: "/assets/js-frameworks.webp",
-    imageAlt: "JavaScript Frameworks webshop screenshot",
+    imageSrc: "/assets/holidaze.webp",
+    imageAlt: "Holidaze booking platform screenshot",
     imageCaption:
-      "JavaScript Frameworks — React webshop with product browsing and cart flow.",
+      "Holidaze — final exam project with venue browsing, booking flow, profile features, and manager tools.",
 
-    logoSrc: "/assets/Webshop-logo.png",
-    logoAlt: "React Webshop logo",
+    logoSrc: "/assets/logo-holidaze.png",
+    logoAlt: "Holidaze logo",
 
     bg: DECK_CARD_BG,
 
@@ -151,39 +192,43 @@ export const projects: readonly Project[] = [
     mobileTransform:
       "max-[900px]:translate-x-0 max-[900px]:translate-y-0 max-[900px]:rotate-0",
 
-    z: "z-10",
+    z: "z-20",
     origin: "origin-bottom-center",
 
-    repoUrl: "https://github.com/NoroffFEU/jsfw-2025-v1-remy-jsframeworks",
-    liveUrl: "https://jsfw-react-remylian.netlify.app/products",
+    repoUrl: "https://github.com/remylian/FED2-PE2",
+    liveUrl: "https://fed-2-pe-2.vercel.app/",
 
-    infoTitle: "JavaScript Frameworks",
+    infoTitle: "Holidaze",
     infoContent:
-      "This project is a fully functional React-based webshop built with TypeScript. It integrates with the Noroff Online Shop API and implements a complete e-commerce flow from product browsing to checkout confirmation.\n\n" +
+      "Holidaze was my final exam project: a full accommodation booking application built with React, TypeScript, TailwindCSS, and the Noroff Holidaze API.\n\n" +
       "What I built:\n" +
-      "- A product listing page fetching data from GET /online-shop\n" +
-      "- Search and sorting functionality (by title and price)\n" +
-      "- Individual product detail pages using dynamic routing\n" +
-      "- Discount handling with calculated percentage badges\n" +
-      "- A persistent shopping cart using React Context + reducer pattern\n" +
-      "- Adjustable quantities, remove item functionality, and total price calculation\n" +
-      "- A checkout success page that clears cart state\n" +
-      "- A fully validated contact form using React Hook Form and Zod\n" +
-      "- Toast notifications for key interactions (add to cart, remove, checkout, validation)\n" +
-      "- Component and page tests using Vitest and React Testing Library\n\n" +
+      "- Public venue browsing with search, sorting, and pagination\n" +
+      "- Individual venue pages with images, details, amenities, and booking options\n" +
+      "- Customer booking flow with date selection, guest count, and price calculation\n" +
+      "- User registration and login with role-aware navigation\n" +
+      "- Profile page with user information and avatar update support\n" +
+      "- Customer bookings page with upcoming and past bookings\n" +
+      "- Venue manager dashboard for managing owned venues\n" +
+      "- Create, edit, and delete venue flows for managers\n" +
+      "- Manager booking overview for venues owned by the logged-in user\n" +
+      "- API validation and safer data handling using Zod schemas\n" +
+      "- State and server data handling using Zustand and TanStack Query\n\n" +
       "Framework choice and why:\n" +
-      "I chose React with TypeScript because I wanted to deepen my understanding of modern frontend architecture and strengthen my TypeScript skills. This assignment required structured state management, API integration, routing, and reusable components — all areas where React excels. Using TypeScript ensured strict typing for API responses, cart state, and component props, reducing potential runtime errors.\n\n" +
+      "I chose React with TypeScript because the project needed routing, reusable UI patterns, role-based flows, shared state, and reliable API integration. TypeScript helped make the data flow safer, especially when working with nested API responses and different user roles.\n\n" +
+      "Architecture and approach:\n" +
+      "The application is structured around separation of concerns. API calls, validation schemas, route guards, reusable components, layout components, and page-level logic are kept separate where possible. This made the project easier to debug, test manually, and extend during the exam period.\n\n" +
       "Challenges and solutions:\n" +
-      "The biggest challenge was structuring the application in a scalable way. Moving from smaller projects to a multi-page application with shared state required rethinking how components communicate. Implementing a cart using Context and a reducer pattern helped centralize logic and avoid prop drilling. Another challenge was properly typing API responses and ensuring queries only ran when parameters were available. Using TanStack Query's configuration options and well-defined interfaces solved this. Careful use of documentation and incremental testing helped stabilize complex features.\n\n" +
+      "The most challenging part was handling the booking flow reliably. Dates needed to be selected, compared, displayed, and submitted in a predictable format. I solved this by using consistent date keys and helper functions for converting and comparing dates.\n\n" +
+      "Another challenge was supporting both customer and venue manager behaviour in the same application. I solved this through role-aware routing, protected routes, and a clear separation between public pages, authenticated customer pages, and manager-only pages.\n\n" +
       "What I learned:\n" +
-      "This project strengthened my understanding of real-world React architecture. I learned how separating concerns — API layer, state management, UI components, and utility functions — improves maintainability. TypeScript made data flow more predictable and safer, especially when working with external APIs. I also gained practical experience with form validation using schema-based validation (Zod), which ensures reliable input handling.\n\n" +
+      "Holidaze helped me bring together everything I had learned across the frontend course: API integration, routing, validation, authentication, state management, responsive UI, error handling, and deployment. It also gave me more confidence in structuring a larger React project and making practical decisions under exam constraints.\n\n" +
       "What I would improve next:\n" +
-      "If I were to extend this project, I would refactor the cart logic into a custom hook abstraction for even clearer separation of concerns. I would also improve accessibility further, refine loading skeleton states for better perceived performance, and potentially introduce integration tests for full user flows such as adding to cart and completing checkout.",
+      "If I continued improving Holidaze, I would add stronger automated tests for booking and manager flows, refine loading and empty states, improve accessibility testing, and polish the calendar interaction further.",
   },
 
   {
     id: 5,
-    title: "Semester Project 2",
+    title: "Auction House",
     theme: "link-3",
 
     shortDescription:
@@ -211,74 +256,25 @@ export const projects: readonly Project[] = [
 
     infoTitle: "Semester Project 2",
     infoContent:
-      "Auction House is a fully functional auction platform built with vanilla TypeScript and TailwindCSS, integrating with the Noroff Auction House API (v2). The goal was to develop a dynamic front-end application without using React or other frontend frameworks, focusing on structure, modularization, and clean architecture.\n\n" +
+      "Auction House is a fully functional auction platform built with vanilla TypeScript and TailwindCSS, integrating with the Noroff Auction House API.\n\n" +
       "What I built:\n" +
       "- User registration restricted to @stud.noroff.no emails\n" +
       "- Secure login/logout with persistent session handling\n" +
       "- Profile management with editable bio, avatar, and banner\n" +
       "- Real-time credit display visible while logged in\n" +
-      "- Full CRUD functionality for listings (create, update, delete)\n" +
+      "- Full CRUD functionality for listings\n" +
       "- Media gallery rendering with flexible API response handling\n" +
       "- Bidding system with live bid history\n" +
       "- Self-overbid prevention logic\n" +
       "- Search and browse functionality for guest users\n" +
       "- Real-time auction countdown\n" +
       "- Lazy-loaded images and loading skeleton states\n\n" +
-      "Unlike framework projects, this assignment required vanilla JavaScript/TypeScript without frontend frameworks. This pushed me to rely on strong architectural decisions instead of framework abstractions. I used Vite for tooling and TailwindCSS for consistent styling, allowing me to focus on modular code structure, API integration, and state handling without React's component system.\n\n" +
+      "Unlike framework projects, this assignment required vanilla JavaScript/TypeScript without frontend frameworks. This pushed me to rely on strong architectural decisions instead of framework abstractions.\n\n" +
       "Challenges and solutions:\n" +
-      "The bidding system was the most complex part. Initially, users could outbid themselves if the page wasn’t refreshed. I solved this by validating active bids in memory before submitting new ones, preventing self-overbidding in real time. Another challenge was inconsistent API media responses, which sometimes returned simple strings and other times structured objects. I built a flexible gallery renderer that handled both cases safely.\n\n" +
-      "Deployment also presented challenges. GitHub Pages caused module-loading issues, so I pivoted to Vercel to ensure stable production hosting. This experience reinforced the importance of adaptability during the deployment phase.\n\n" +
+      "The bidding system was the most complex part. I solved self-overbidding by validating active bids in memory before submitting new ones. Another challenge was inconsistent API media responses, which I handled with a flexible gallery renderer.\n\n" +
       "What I learned:\n" +
-      "Building a complex application without a frontend framework strengthened my understanding of core JavaScript architecture. I had to think carefully about separation of concerns, organizing API calls, UI rendering, and utility functions into clear modules. I learned how important predictable state management is when frameworks are not handling it for you.\n\n" +
-      "I also gained deeper experience with debugging real-world issues, such as race conditions in bidding and edge cases in user interaction. This project improved both my technical discipline and my problem-solving persistence.\n\n" +
+      "Building a complex application without a frontend framework strengthened my understanding of core JavaScript architecture, modular code, and predictable state handling.\n\n" +
       "What I would improve next:\n" +
-      "If I were to extend this project, I would further refactor larger modules into smaller, single-responsibility files. I would also introduce light automated testing for critical flows like bidding and listing creation. From a UX perspective, I would enhance accessibility further and improve edge-case handling for broken media URLs or expired sessions.",
-  },
-
-  {
-    id: 6,
-    title: "CSS Frameworks",
-    theme: "link-1",
-
-    shortDescription:
-      "A responsive multi-page site built with Tailwind CSS, focusing on layout, reusable components, and a consistent design system.",
-
-    imageSrc: "/assets/css-frameworks-screenshot.webp",
-    imageAlt: "CSS Frameworks project screenshot",
-    imageCaption:
-      "CSS Frameworks — responsive pages built with reusable components and consistent spacing and typography.",
-
-    logoSrc: "/assets/css-frameworks-logo.webp",
-    logoAlt: "CSS Frameworks logo",
-
-    bg: DECK_CARD_BG,
-
-    transform: "translate-x-[15px] rotate-[2deg]",
-    mobileTransform:
-      "max-[900px]:translate-x-[0%] max-[900px]:translate-y-[-15%] max-[900px]:rotate-0",
-
-    z: "z-20",
-    origin: "origin-bottom-center",
-
-    repoUrl: "https://github.com/remylian/CA-css-frameworks",
-    liveUrl: "https://remylian.github.io/CA-css-frameworks/",
-
-    infoTitle: "CSS Frameworks",
-    infoContent:
-      "This project is a responsive multi-page social media interface built with Tailwind CSS.\n\n" +
-      "What I built:\n" +
-      "- A login page with HTML validation and styled feedback\n" +
-      "- A feed page with search, sorting UI, and a collapsible post creation form\n" +
-      "- A profile page with banner, avatar, follower stats, and post grid\n" +
-      "- Reusable layout patterns using consistent spacing, typography, and utility classes\n" +
-      "- Dark/light mode toggle shared across all pages\n\n" +
-      "Framework choice and why:\n" +
-      "I chose Tailwind CSS because I wanted to practice working with a utility-first framework. It was new to me, and I specifically wanted to challenge myself by stepping away from traditional CSS structure and thinking in utilities instead.\n\n" +
-      "Challenges and solutions:\n" +
-      "The biggest challenge was adapting to a new way of thinking. Instead of writing separate CSS rules, I had to build layout and styling directly in the markup using utility classes. Memorizing key spacing, layout, and typography utilities took time. I relied heavily on the official documentation, which became an important part of my workflow. Over time, I started recognizing patterns and working more efficiently.\n\n" +
-      "What I learned:\n" +
-      "Utility-first CSS can be extremely practical. It removes the mental overhead of naming classes and switching between CSS and HTML files. Because styles are applied directly in the markup, it's easier to see how a component is structured. It also encourages consistency in spacing and layout. Once the core utilities become familiar, development speed increases significantly.\n\n" +
-      "What I would improve next:\n" +
-      "If I were to continue this project, I would extract more repeated patterns into reusable components and possibly introduce a small design system layer. I would also improve accessibility further by refining focus states and keyboard navigation across all interactive elements.",
+      "If I were to extend this project, I would further refactor larger modules, add automated testing for critical flows, and improve edge-case handling for broken media or expired sessions.",
   },
 ];

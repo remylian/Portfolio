@@ -1,5 +1,7 @@
 import { Link, NavLink, useNavigate } from "react-router-dom";
 
+import { withBase } from "../../lib/paths";
+
 function navLinkClass({ isActive }: { isActive: boolean }) {
   return [
     "rounded-md px-3 py-2 text-sm transition",
@@ -15,7 +17,20 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-100 border-b border-white/10 bg-black/25 backdrop-blur">
       <div className="container-page flex items-center justify-between py-3">
-        <Link to="/" className="group flex items-center gap-3">
+        <Link
+          to="/"
+          className="group flex items-center gap-3 rounded-lg focus-visible:ring-2 focus-visible:ring-cyan-300/70 focus-visible:outline-none"
+        >
+          <div className="relative h-10 w-10 shrink-0 overflow-hidden border border-white/15 bg-white/5 shadow-[0_0_1rem_rgba(34,211,238,0.12)]">
+            <img
+              src={withBase("assets/favicon-32x32.png")}
+              alt="Remy Lian"
+              className="h-full w-full object-cover"
+              loading="eager"
+              draggable={false}
+            />
+          </div>
+
           <div className="leading-tight">
             <div className="text-sm font-semibold tracking-wide text-white">
               Remy Lian
@@ -36,9 +51,7 @@ export default function Header() {
           >
             About
           </button>
-        </nav>
 
-        <div className="flex items-center gap-2">
           <button
             type="button"
             onClick={() => navigate("/#contact")}
@@ -46,7 +59,7 @@ export default function Header() {
           >
             Contact
           </button>
-        </div>
+        </nav>
       </div>
     </header>
   );

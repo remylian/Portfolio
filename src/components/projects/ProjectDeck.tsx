@@ -14,7 +14,6 @@ function getStackOffset(index: number) {
   return "translate-x-[6px] translate-y-[6px]";
 }
 
-// Page-theme (dark + neon) — same style for all TOC buttons
 function getTocButtonClasses(selected: boolean) {
   const base =
     "w-full rounded border px-3 py-2 text-left text-sm transition " +
@@ -33,7 +32,6 @@ function getTocButtonClasses(selected: boolean) {
   );
 }
 
-/** Page-theme cover styling */
 const COVER_TINT = "from-violet-500/22 via-black/15 to-cyan-400/18";
 const COVER_GLOW = "0 0 1.6rem rgba(34,211,238,0.16)";
 const COVER_TEXT = "text-white [text-shadow:0_0_10px_rgba(34,211,238,0.18)]";
@@ -72,7 +70,6 @@ export default function ProjectDeck({ onInfo }: Props) {
 
   return (
     <section className="flex flex-col-reverse items-center gap-6 min-[901px]:flex-row min-[901px]:items-start">
-      {/* TOC panel */}
       <nav
         aria-hidden={!isOpen}
         className={`w-[min(520px,92vw)] rounded-md border border-white/12 bg-zinc-950/85 p-3 shadow-lg transition-all duration-500 min-[901px]:w-[260px] ${
@@ -98,11 +95,11 @@ export default function ProjectDeck({ onInfo }: Props) {
           </button>
         </div>
 
-        {/* Fixed height area that scrolls internally + thin scrollbar */}
         <div className="thin-scroll h-[210px] overflow-auto pr-1">
           <ul className="space-y-2">
             {ordered.map((p) => {
               const selected = p.id === activeId;
+
               return (
                 <li key={p.id}>
                   <button
@@ -135,7 +132,6 @@ export default function ProjectDeck({ onInfo }: Props) {
         </div>
       </nav>
 
-      {/* Deck visual */}
       <div className="relative h-[300px] w-[200px] shrink-0 overflow-visible">
         {ordered.map((card, index) => {
           const isActive = isOpen && activeId === card.id;
@@ -146,31 +142,25 @@ export default function ProjectDeck({ onInfo }: Props) {
               key={card.id}
               className={`absolute inset-0 rounded-lg border border-white/12 shadow-md transition-transform duration-500 ${card.bg} ${card.origin} ${stackOffset} ${
                 isActive
-                  ? // IMPORTANT: active must be on top (mobile only), but non-active cards must maintain their original stacking order (desktop + mobile) to preserve the layered “stack” look
-                    `z-[40] max-[900px]:z-[60] ${ACTIVE_SPOT} ${ACTIVE_SPOT_MOBILE} shadow-[0_0_1.6rem_rgba(34,211,238,0.22)]`
+                  ? `z-[40] max-[900px]:z-[60] ${ACTIVE_SPOT} ${ACTIVE_SPOT_MOBILE} shadow-[0_0_1.6rem_rgba(34,211,238,0.22)]`
                   : card.z
               } `}
             >
               <div className="relative flex h-full w-full flex-col items-center justify-between p-4">
-                {/* Clickable “article link” area */}
                 <Link
                   to={getProjectPath(card.id)}
-                  className="w-full rounded outline-none focus-visible:ring-2 focus-visible:ring-white/35"
+                  className="flex w-full flex-1 flex-col rounded outline-none focus-visible:ring-2 focus-visible:ring-white/35"
                   aria-label={`Open article page for ${card.title}`}
                 >
                   <h3 className="text-center text-[11px] font-semibold tracking-wide text-white">
                     {card.title}
                   </h3>
 
-                  <p className="mt-1 line-clamp-3 text-center text-[10px] leading-snug text-white/70">
-                    {card.shortDescription}
-                  </p>
-
-                  <div className="mt-2 flex flex-1 items-center justify-center">
+                  <div className="flex flex-1 items-center justify-center">
                     <img
                       src={withBase(card.logoSrc)}
                       alt={card.logoAlt}
-                      className="max-h-24 w-auto object-contain"
+                      className="max-h-28 w-auto object-contain"
                       loading="lazy"
                       draggable={false}
                     />
@@ -211,7 +201,6 @@ export default function ProjectDeck({ onInfo }: Props) {
           );
         })}
 
-        {/* Cover toggle (consistent page-theme tint/glow/text) */}
         <button
           type="button"
           onClick={() => {
@@ -226,17 +215,14 @@ export default function ProjectDeck({ onInfo }: Props) {
           }}
           className={`group absolute inset-0 rounded-lg bg-cover bg-center shadow-lg transition-[opacity,filter,box-shadow] duration-300 ${
             isOpen
-              ? // MOBILE: cover goes behind active card
-                "opacity-80 max-[900px]:pointer-events-none max-[900px]:z-0 max-[900px]:opacity-25 min-[901px]:z-50 min-[901px]:opacity-95"
+              ? "opacity-80 max-[900px]:pointer-events-none max-[900px]:z-0 max-[900px]:opacity-25 min-[901px]:z-50 min-[901px]:opacity-95"
               : "z-50 opacity-100"
           } hover:brightness-110`}
         >
-          {/* fixed page-theme tint */}
           <div
             className={`pointer-events-none absolute inset-0 bg-gradient-to-br ${COVER_TINT}`}
           />
 
-          {/* slight hover glow */}
           <div
             className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
             style={{ boxShadow: COVER_GLOW }}

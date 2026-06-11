@@ -18,7 +18,7 @@ const DEFAULT_DISPLAY: Display = {
 };
 
 const ABOUT_TEXT =
-  "Hello there! I’m a frontend developer based in Trondheim, Norway, currently finishing my studies at Noroff.\n\n" +
+  "Hello there! I’m a frontend developer based in Trondheim, Norway, and a recent graduate of Noroff (march-26).\n\n" +
   "I enjoy building clean, user-focused interfaces and turning design ideas into reliable, maintainable code. I care about structure, polish, and shipping.\n\n" +
   "Outside of development, I’m a family man and I practice martial arts — both keep me grounded, focused, and consistent.\n\n" +
   "I’m actively applying for junior frontend roles where I can contribute to real products and keep growing with a team.";
@@ -236,7 +236,7 @@ export default function HomePage() {
             <div>
               <h2 className="text-xl font-semibold text-white">Project deck</h2>
               <p className="mt-1 text-sm text-white/65">
-                Three required course projects — open each one to read the full
+                Selected course projects — open each one to read the full
                 article page.
               </p>
             </div>
