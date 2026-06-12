@@ -80,52 +80,6 @@ export const projects: readonly Project[] = [
   },
   {
     id: 2,
-    title: "Adventurer’s Alehouse",
-    theme: "link-2",
-
-    shortDescription:
-      "Adventurer’s Alehouse is a themed blog-style website inspired by fantasy taverns, tabletop roleplaying, and D&D-style storytelling.",
-
-    imageSrc: "/assets/alehouse-hero.png",
-    imageAlt: "Adventurer's Alehouse homepage hero section",
-    imageCaption:
-      "Adventurer’s Alehouse — fantasy tavern concept site with immersive theming.",
-
-    logoSrc: "/assets/logo.svg",
-    logoAlt: "Adventurer’s Alehouse logo",
-
-    bg: DECK_CARD_BG,
-
-    transform: "translate-x-[-140px] -rotate-[55deg]",
-    mobileTransform:
-      "max-[900px]:translate-x-[-25%] max-[900px]:translate-y-[-10%] max-[900px]:rotate-0",
-
-    z: "z-40",
-    origin: "origin-bottom",
-
-    repoUrl: "https://github.com/NoroffFEU/FED1-PE1-remylian",
-    liveUrl: "https://norofffeu.github.io/FED1-PE1-remylian/",
-
-    infoTitle: "Adventurer’s Alehouse",
-    infoContent:
-      "Adventurer’s Alehouse was my first-year Exam project, and is a themed blog-style website inspired by fantasy taverns, tabletop roleplaying, and D&D-style storytelling.\n\n" +
-      "What I built:\n" +
-      "- A themed homepage with a clear visual identity\n" +
-      "- Blog-style content structure\n" +
-      "- A design direction built around fantasy atmosphere\n" +
-      "- Responsive page layouts\n" +
-      "- Navigation and page sections designed to support exploration\n\n" +
-      "Focus and approach:\n" +
-      "The main focus was combining content structure with personality. I wanted the site to feel more memorable than a standard blog while still keeping it understandable and usable.\n\n" +
-      "Challenges and solutions:\n" +
-      "The biggest challenge was balancing style and readability. A fantasy-themed site can easily become too decorative, so I focused on keeping the structure clear while using visuals, naming, and atmosphere to create personality.\n\n" +
-      "What I learned:\n" +
-      "This project taught me a lot about matching design decisions to a concept. I became more aware of how typography, imagery, layout, and tone all contribute to the user’s first impression.\n\n" +
-      "What I would improve next:\n" +
-      "If I were to revisit the project, I would refine the article layout, improve accessibility and contrast in some areas, and rebuild parts of the site with a more modern component-based structure.",
-  },
-  {
-    id: 3,
     title: "Community Science Museum",
     theme: "link-3",
 
@@ -171,7 +125,104 @@ export const projects: readonly Project[] = [
       "If I continued the project, I would improve the visual polish, add stronger accessibility testing, refine the mobile navigation, and create more reusable layout patterns.",
   },
   {
+    id: 3,
+    title: "Adventurer’s Alehouse",
+    theme: "link-2",
+
+    shortDescription:
+      "Adventurer’s Alehouse is a themed blog-style website inspired by fantasy taverns, tabletop roleplaying, and D&D-style storytelling.",
+
+    imageSrc: "/assets/alehouse-hero.png",
+    imageAlt: "Adventurer's Alehouse homepage hero section",
+    imageCaption:
+      "Adventurer’s Alehouse — fantasy tavern concept site with immersive theming.",
+
+    logoSrc: "/assets/logo.svg",
+    logoAlt: "Adventurer’s Alehouse logo",
+
+    bg: DECK_CARD_BG,
+
+    transform: "translate-x-[-140px] -rotate-[55deg]",
+    mobileTransform:
+      "max-[900px]:translate-x-[-25%] max-[900px]:translate-y-[-10%] max-[900px]:rotate-0",
+
+    z: "z-40",
+    origin: "origin-bottom",
+
+    repoUrl: "https://github.com/NoroffFEU/FED1-PE1-remylian",
+    liveUrl: "https://norofffeu.github.io/FED1-PE1-remylian/",
+
+    infoTitle: "Adventurer’s Alehouse",
+    infoContent:
+      "Adventurer’s Alehouse was my first-year Exam project, and is a themed blog-style website inspired by fantasy taverns, tabletop roleplaying, and D&D-style storytelling.\n\n" +
+      "What I built:\n" +
+      "- A themed homepage with a clear visual identity\n" +
+      "- Blog-style content structure\n" +
+      "- A design direction built around fantasy atmosphere\n" +
+      "- Responsive page layouts\n" +
+      "- Navigation and page sections designed to support exploration\n\n" +
+      "Focus and approach:\n" +
+      "The main focus was combining content structure with personality. I wanted the site to feel more memorable than a standard blog while still keeping it understandable and usable.\n\n" +
+      "Challenges and solutions:\n" +
+      "The biggest challenge was balancing style and readability. A fantasy-themed site can easily become too decorative, so I focused on keeping the structure clear while using visuals, naming, and atmosphere to create personality.\n\n" +
+      "What I learned:\n" +
+      "This project taught me a lot about matching design decisions to a concept. I became more aware of how typography, imagery, layout, and tone all contribute to the user’s first impression.\n\n" +
+      "What I would improve next:\n" +
+      "If I were to revisit the project, I would refine the article layout, improve accessibility and contrast in some areas, and rebuild parts of the site with a more modern component-based structure.",
+  },
+  {
     id: 4,
+    title: "Auction House",
+    theme: "link-3",
+
+    shortDescription:
+      "An auction marketplace with authentication, listings, bidding flow, profile features, and API-driven data.",
+
+    imageSrc: "/assets/sp2.webp",
+    imageAlt: "Semester Project 2 auction platform screenshot",
+    imageCaption:
+      "Semester Project 2 — full auction platform with listing and bidding features.",
+
+    logoSrc: "/assets/logo-auction.png",
+    logoAlt: "Auction House logo",
+
+    bg: DECK_CARD_BG,
+
+    transform: "translate-x-[0px] rotate-[0deg]",
+    mobileTransform:
+      "max-[900px]:translate-x-0 max-[900px]:translate-y-0 max-[900px]:rotate-0",
+
+    z: "z-0",
+    origin: "origin-bottom-center",
+
+    repoUrl: "https://github.com/remylian/FED2-SP2",
+    liveUrl: "https://fed-2-sp-2.vercel.app/",
+
+    infoTitle: "Semester Project 2",
+    infoContent:
+      "Auction House is a fully functional auction platform built with vanilla TypeScript and TailwindCSS, integrating with the Noroff Auction House API.\n\n" +
+      "What I built:\n" +
+      "- User registration restricted to @stud.noroff.no emails\n" +
+      "- Secure login/logout with persistent session handling\n" +
+      "- Profile management with editable bio, avatar, and banner\n" +
+      "- Real-time credit display visible while logged in\n" +
+      "- Full CRUD functionality for listings\n" +
+      "- Media gallery rendering with flexible API response handling\n" +
+      "- Bidding system with live bid history\n" +
+      "- Self-overbid prevention logic\n" +
+      "- Search and browse functionality for guest users\n" +
+      "- Real-time auction countdown\n" +
+      "- Lazy-loaded images and loading skeleton states\n\n" +
+      "Unlike framework projects, this assignment required vanilla JavaScript/TypeScript without frontend frameworks. This pushed me to rely on strong architectural decisions instead of framework abstractions.\n\n" +
+      "Challenges and solutions:\n" +
+      "The bidding system was the most complex part. I solved self-overbidding by validating active bids in memory before submitting new ones. Another challenge was inconsistent API media responses, which I handled with a flexible gallery renderer.\n\n" +
+      "What I learned:\n" +
+      "Building a complex application without a frontend framework strengthened my understanding of core JavaScript architecture, modular code, and predictable state handling.\n\n" +
+      "What I would improve next:\n" +
+      "If I were to extend this project, I would further refactor larger modules, add automated testing for critical flows, and improve edge-case handling for broken media or expired sessions.",
+  },
+  {
+    id: 5,
     title: "Holidaze",
     theme: "link-1",
 
@@ -224,57 +275,5 @@ export const projects: readonly Project[] = [
       "Holidaze helped me bring together everything I had learned across the frontend course: API integration, routing, validation, authentication, state management, responsive UI, error handling, and deployment. It also gave me more confidence in structuring a larger React project and making practical decisions under exam constraints.\n\n" +
       "What I would improve next:\n" +
       "If I continued improving Holidaze, I would add stronger automated tests for booking and manager flows, refine loading and empty states, improve accessibility testing, and polish the calendar interaction further.",
-  },
-
-  {
-    id: 5,
-    title: "Auction House",
-    theme: "link-3",
-
-    shortDescription:
-      "An auction marketplace with authentication, listings, bidding flow, profile features, and API-driven data.",
-
-    imageSrc: "/assets/sp2.webp",
-    imageAlt: "Semester Project 2 auction platform screenshot",
-    imageCaption:
-      "Semester Project 2 — full auction platform with listing and bidding features.",
-
-    logoSrc: "/assets/logo-auction.png",
-    logoAlt: "Auction House logo",
-
-    bg: DECK_CARD_BG,
-
-    transform: "translate-x-[0px] rotate-[0deg]",
-    mobileTransform:
-      "max-[900px]:translate-x-0 max-[900px]:translate-y-0 max-[900px]:rotate-0",
-
-    z: "z-0",
-    origin: "origin-bottom-center",
-
-    repoUrl: "https://github.com/remylian/FED2-SP2",
-    liveUrl: "https://fed-2-sp-2.vercel.app/",
-
-    infoTitle: "Semester Project 2",
-    infoContent:
-      "Auction House is a fully functional auction platform built with vanilla TypeScript and TailwindCSS, integrating with the Noroff Auction House API.\n\n" +
-      "What I built:\n" +
-      "- User registration restricted to @stud.noroff.no emails\n" +
-      "- Secure login/logout with persistent session handling\n" +
-      "- Profile management with editable bio, avatar, and banner\n" +
-      "- Real-time credit display visible while logged in\n" +
-      "- Full CRUD functionality for listings\n" +
-      "- Media gallery rendering with flexible API response handling\n" +
-      "- Bidding system with live bid history\n" +
-      "- Self-overbid prevention logic\n" +
-      "- Search and browse functionality for guest users\n" +
-      "- Real-time auction countdown\n" +
-      "- Lazy-loaded images and loading skeleton states\n\n" +
-      "Unlike framework projects, this assignment required vanilla JavaScript/TypeScript without frontend frameworks. This pushed me to rely on strong architectural decisions instead of framework abstractions.\n\n" +
-      "Challenges and solutions:\n" +
-      "The bidding system was the most complex part. I solved self-overbidding by validating active bids in memory before submitting new ones. Another challenge was inconsistent API media responses, which I handled with a flexible gallery renderer.\n\n" +
-      "What I learned:\n" +
-      "Building a complex application without a frontend framework strengthened my understanding of core JavaScript architecture, modular code, and predictable state handling.\n\n" +
-      "What I would improve next:\n" +
-      "If I were to extend this project, I would further refactor larger modules, add automated testing for critical flows, and improve edge-case handling for broken media or expired sessions.",
   },
 ];

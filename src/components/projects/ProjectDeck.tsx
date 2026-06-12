@@ -1,7 +1,6 @@
 import { useMemo, useState } from "react";
-import { Link } from "react-router-dom";
 
-import { withBase, getProjectPath } from "../../lib/paths";
+import { withBase } from "../../lib/paths";
 import { projects, type Project } from "../../data/projects";
 
 type Props = {
@@ -147,8 +146,7 @@ export default function ProjectDeck({ onInfo }: Props) {
               } `}
             >
               <div className="relative flex h-full w-full flex-col items-center justify-between p-4">
-                <Link
-                  to={getProjectPath(card.id)}
+                <div
                   className="flex w-full flex-1 flex-col rounded outline-none focus-visible:ring-2 focus-visible:ring-white/35"
                   aria-label={`Open article page for ${card.title}`}
                 >
@@ -165,7 +163,7 @@ export default function ProjectDeck({ onInfo }: Props) {
                       draggable={false}
                     />
                   </div>
-                </Link>
+                </div>
 
                 {isActive ? (
                   <div className="flex gap-2 pb-1">

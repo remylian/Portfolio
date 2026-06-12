@@ -118,10 +118,11 @@ export default function HomePage() {
 
                 <button
                   type="button"
-                  onClick={() => navigate("/", { replace: true })}
+                  onClick={() => navigate("/#contact")}
                   className="rounded-lg border border-white/12 bg-white/5 px-3 py-1.5 text-sm text-white/80 transition hover:border-white/20 hover:bg-white/8 focus-visible:ring-2 focus-visible:ring-cyan-300/70 focus-visible:outline-none"
+                  style={{ boxShadow: "var(--glow)" }}
                 >
-                  Back
+                  Contact
                 </button>
               </div>
 
@@ -236,8 +237,8 @@ export default function HomePage() {
             <div>
               <h2 className="text-xl font-semibold text-white">Project deck</h2>
               <p className="mt-1 text-sm text-white/65">
-                Selected course projects — open each one to read the full
-                article page.
+                Selected course projects — click for expanded info and relevant
+                links.
               </p>
             </div>
           </div>
