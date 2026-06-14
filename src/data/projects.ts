@@ -57,8 +57,8 @@ export const projects: readonly Project[] = [
     z: "z-50",
     origin: "origin-bottom-center",
 
-    repoUrl: "https://github.com/NoroffFEU/html-css-course-assignment-remylian",
-    liveUrl: "https://norofffeu.github.io/html-css-course-assignment-remylian/",
+    repoUrl: "https://github.com/remylian/html-css-course-assignment-remylian",
+    liveUrl: "https://remylian.github.io/html-css-course-assignment-remylian/",
 
     infoTitle: "Rainydays",
     infoContent:
@@ -149,8 +149,8 @@ export const projects: readonly Project[] = [
     z: "z-40",
     origin: "origin-bottom",
 
-    repoUrl: "https://github.com/NoroffFEU/FED1-PE1-remylian",
-    liveUrl: "https://norofffeu.github.io/FED1-PE1-remylian/",
+    repoUrl: "https://github.com/remylian/FED1-PE1-remylian",
+    liveUrl: "https://remylian.github.io/FED1-PE1-remylian/",
 
     infoTitle: "Adventurer’s Alehouse",
     infoContent:
