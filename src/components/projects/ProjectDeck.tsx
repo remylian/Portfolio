@@ -1,7 +1,9 @@
-import { useMemo, useState } from "react";
+import { useState } from "react";
 
 import { withBase } from "../../lib/paths";
 import { projects, type Project } from "../../data/projects";
+
+import ProjectTOC from "./ProjectTOC";
 
 type Props = {
   onInfo: (project: Project) => void;
@@ -13,53 +15,38 @@ function getStackOffset(index: number) {
   return "translate-x-[6px] translate-y-[6px]";
 }
 
-function getTocButtonClasses(selected: boolean) {
-  const base =
-    "w-full rounded border px-3 py-2 text-left text-sm transition " +
-    "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300/70";
-
-  if (selected) {
-    return (
-      base +
-      " border-white/25 bg-white/10 text-white shadow-[0_0_1.0rem_rgba(34,211,238,0.18)]"
-    );
-  }
-
-  return (
-    base +
-    " border-white/12 bg-white/5 text-white/85 hover:bg-white/8 hover:border-white/18"
-  );
-}
-
 const COVER_TINT = "from-violet-500/22 via-black/15 to-cyan-400/18";
 const COVER_GLOW = "0 0 1.6rem rgba(34,211,238,0.16)";
 const COVER_TEXT = "text-white [text-shadow:0_0_10px_rgba(34,211,238,0.18)]";
+
+const ACTIVE_SPOT = "translate-x-[240px] translate-y-0 rotate-[10deg]";
+
+const ACTIVE_SPOT_MOBILE =
+  "max-[900px]:translate-x-0 max-[900px]:-translate-y-[18px] max-[900px]:rotate-0 max-[900px]:scale-[1.03]";
 
 export default function ProjectDeck({ onInfo }: Props) {
   const [isOpen, setIsOpen] = useState(false);
   const [activeId, setActiveId] = useState<number | null>(null);
 
-  const ordered = useMemo(() => projects, []);
-
-  const ACTIVE_SPOT = "translate-x-[240px] translate-y-0 rotate-[10deg]";
-  const ACTIVE_SPOT_MOBILE =
-    "max-[900px]:translate-x-0 max-[900px]:-translate-y-[18px] max-[900px]:rotate-0 max-[900px]:scale-[1.03]";
-
   function openTOC() {
     setIsOpen(true);
   }
 
-  function closeTOC() {
-    setIsOpen(false);
+  function clearSelection() {
     setActiveId(null);
   }
 
+  function closeTOC() {
+    setIsOpen(false);
+    clearSelection();
+  }
+
   function toggleCover() {
-    setIsOpen((prev) => {
-      const next = !prev;
-      if (!next) setActiveId(null);
-      return next;
-    });
+    if (isOpen) {
+      closeTOC();
+    } else {
+      openTOC();
+    }
   }
 
   function selectProject(project: Project) {
@@ -69,70 +56,19 @@ export default function ProjectDeck({ onInfo }: Props) {
 
   return (
     <section className="flex flex-col-reverse items-center gap-6 min-[901px]:flex-row min-[901px]:items-start">
-      <nav
-        aria-hidden={!isOpen}
-        className={`w-[min(520px,92vw)] rounded-md border border-white/12 bg-zinc-950/85 p-3 shadow-lg transition-all duration-500 min-[901px]:w-[260px] ${
-          isOpen
-            ? "translate-y-0 opacity-100"
-            : "pointer-events-none -translate-y-2 opacity-0"
-        } `}
-        style={{
-          boxShadow: isOpen ? "0 0 1.6rem rgba(34,211,238,0.16)" : undefined,
-        }}
-      >
-        <div className="mb-2 flex items-center justify-between gap-3">
-          <h3 className="text-sm font-semibold text-white">
-            Table of Contents
-          </h3>
+      {/* Categorized table of contents */}
+      <ProjectTOC
+        projects={projects}
+        isOpen={isOpen}
+        activeId={activeId}
+        onSelect={selectProject}
+        onClose={closeTOC}
+        onClear={clearSelection}
+      />
 
-          <button
-            type="button"
-            onClick={closeTOC}
-            className="rounded border border-white/15 bg-white/8 px-2 py-1 text-xs text-white/80 transition hover:bg-white/12"
-          >
-            Close ✕
-          </button>
-        </div>
-
-        <div className="thin-scroll h-[210px] overflow-auto pr-1">
-          <ul className="space-y-2">
-            {ordered.map((p) => {
-              const selected = p.id === activeId;
-
-              return (
-                <li key={p.id}>
-                  <button
-                    type="button"
-                    onClick={() => selectProject(p)}
-                    className={getTocButtonClasses(selected)}
-                  >
-                    {p.title}
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-
-        <div className="mt-3 flex items-center justify-between">
-          <p className="text-xs text-white/60">
-            {activeId
-              ? "Selected project is shown on the deck."
-              : "Pick a project to open it."}
-          </p>
-
-          <button
-            type="button"
-            onClick={() => setActiveId(null)}
-            className="rounded border border-white/12 bg-white/6 px-2 py-1 text-xs text-white/75 transition hover:bg-white/10"
-          >
-            Clear
-          </button>
-        </div>
-      </nav>
-
-      <div className="relative h-[300px] w-[200px] shrink-0 overflow-visible">
-        {ordered.map((card, index) => {
+      {/* Project card deck */}
+      <div className="relative h-75 w-50 shrink-0 overflow-visible">
+        {projects.map((card, index) => {
           const isActive = isOpen && activeId === card.id;
           const stackOffset = getStackOffset(index);
 
@@ -143,13 +79,11 @@ export default function ProjectDeck({ onInfo }: Props) {
                 isActive
                   ? `z-[40] max-[900px]:z-[60] ${ACTIVE_SPOT} ${ACTIVE_SPOT_MOBILE} shadow-[0_0_1.6rem_rgba(34,211,238,0.22)]`
                   : card.z
-              } `}
+              }`}
             >
               <div className="relative flex h-full w-full flex-col items-center justify-between p-4">
-                <div
-                  className="flex w-full flex-1 flex-col rounded outline-none focus-visible:ring-2 focus-visible:ring-white/35"
-                  aria-label={`Open article page for ${card.title}`}
-                >
+                {/* Project title and logo */}
+                <div className="flex w-full flex-1 flex-col rounded">
                   <h3 className="text-center text-[11px] font-semibold tracking-wide text-white">
                     {card.title}
                   </h3>
@@ -165,46 +99,51 @@ export default function ProjectDeck({ onInfo }: Props) {
                   </div>
                 </div>
 
+                {/* External project links */}
                 {isActive ? (
-                  <div className="flex gap-2 pb-1">
-                    <a
-                      href={card.repoUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="rounded border border-white/15 bg-white/8 px-3 py-1 text-xs text-white/90 transition hover:border-white/25 hover:bg-white/14 focus-visible:ring-2 focus-visible:ring-cyan-300/70 focus-visible:outline-none"
-                      style={{
-                        boxShadow: "0 0 0.6rem rgba(34, 211, 238, 0.18)",
-                      }}
-                    >
-                      repo
-                    </a>
+                  <div className="flex min-h-6.5 gap-2 pb-1">
+                    {card.repoUrl && (
+                      <a
+                        href={card.repoUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label={`Open ${card.title} repository`}
+                        className="rounded border border-white/15 bg-white/8 px-3 py-1 text-xs text-white/90 transition hover:border-white/25 hover:bg-white/14 focus-visible:ring-2 focus-visible:ring-cyan-300/70 focus-visible:outline-none"
+                        style={{
+                          boxShadow: "0 0 0.6rem rgba(34, 211, 238, 0.18)",
+                        }}
+                      >
+                        repo
+                      </a>
+                    )}
 
-                    <a
-                      href={card.liveUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="rounded border border-white/15 bg-white/8 px-3 py-1 text-xs text-white/90 transition hover:border-white/25 hover:bg-white/14 focus-visible:ring-2 focus-visible:ring-cyan-300/70 focus-visible:outline-none"
-                      style={{
-                        boxShadow: "0 0 0.6rem rgba(124, 58, 237, 0.18)",
-                      }}
-                    >
-                      live
-                    </a>
+                    {card.liveUrl && (
+                      <a
+                        href={card.liveUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label={`Open ${card.title} live website`}
+                        className="rounded border border-white/15 bg-white/8 px-3 py-1 text-xs text-white/90 transition hover:border-white/25 hover:bg-white/14 focus-visible:ring-2 focus-visible:ring-cyan-300/70 focus-visible:outline-none"
+                        style={{
+                          boxShadow: "0 0 0.6rem rgba(124, 58, 237, 0.18)",
+                        }}
+                      >
+                        live
+                      </a>
+                    )}
                   </div>
                 ) : (
-                  <div className="h-[26px]" />
+                  <div className="h-6.5" />
                 )}
               </div>
             </div>
           );
         })}
 
+        {/* Interactive book cover */}
         <button
           type="button"
-          onClick={() => {
-            if (isOpen) toggleCover();
-            else openTOC();
-          }}
+          onClick={toggleCover}
           aria-expanded={isOpen}
           aria-label="Toggle project table of contents"
           style={{

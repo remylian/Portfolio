@@ -1,8 +1,11 @@
 export type ProjectTheme = "link-1" | "link-2" | "link-3";
 
+export type ProjectCategory = "client" | "personal" | "school";
+
 export type Project = {
   id: number;
   title: string;
+  category: ProjectCategory;
   theme: ProjectTheme;
 
   logoSrc: string;
@@ -16,8 +19,8 @@ export type Project = {
   z: string;
   origin: string;
 
-  repoUrl: string;
-  liveUrl: string;
+  repoUrl?: string;
+  liveUrl?: string;
 
   shortDescription: string;
   imageSrc: string;
@@ -35,6 +38,7 @@ export const projects: readonly Project[] = [
   {
     id: 1,
     title: "Rainydays",
+    category: "school",
     theme: "link-1",
 
     shortDescription:
@@ -81,6 +85,7 @@ export const projects: readonly Project[] = [
   {
     id: 2,
     title: "Community Science Museum",
+    category: "school",
     theme: "link-3",
 
     shortDescription:
@@ -127,6 +132,7 @@ export const projects: readonly Project[] = [
   {
     id: 3,
     title: "Adventurer’s Alehouse",
+    category: "school",
     theme: "link-2",
 
     shortDescription:
@@ -173,6 +179,7 @@ export const projects: readonly Project[] = [
   {
     id: 4,
     title: "Auction House",
+    category: "school",
     theme: "link-3",
 
     shortDescription:
@@ -224,6 +231,7 @@ export const projects: readonly Project[] = [
   {
     id: 5,
     title: "Holidaze",
+    category: "school",
     theme: "link-1",
 
     shortDescription:
@@ -269,7 +277,7 @@ export const projects: readonly Project[] = [
       "Architecture and approach:\n" +
       "The application is structured around separation of concerns. API calls, validation schemas, route guards, reusable components, layout components, and page-level logic are kept separate where possible. This made the project easier to debug, test manually, and extend during the exam period.\n\n" +
       "Challenges and solutions:\n" +
-      "The most challenging part was handling the booking flow reliably. Dates needed to be selected, compared, displayed, and submitted in a predictable format. I solved this by using consistent date keys and helper functions for converting and comparing dates.\n\n" +
+      "The most challenging part was handling the booking flow reliably. Dates needed to be selected, compared, displayed, and submitted in a predictable format. I solved this through using consistent date keys and helper functions for converting and comparing dates.\n\n" +
       "Another challenge was supporting both customer and venue manager behaviour in the same application. I solved this through role-aware routing, protected routes, and a clear separation between public pages, authenticated customer pages, and manager-only pages.\n\n" +
       "What I learned:\n" +
       "Holidaze helped me bring together everything I had learned across the frontend course: API integration, routing, validation, authentication, state management, responsive UI, error handling, and deployment. It also gave me more confidence in structuring a larger React project and making practical decisions under exam constraints.\n\n" +
