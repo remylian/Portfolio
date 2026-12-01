@@ -4,6 +4,7 @@ import { withBase } from "../../lib/paths";
 import { projects, type Project } from "../../data/projects";
 
 import ProjectTOC from "./ProjectTOC";
+import ProjectStatus from "./ProjectStatus";
 
 type Props = {
   onInfo: (project: Project) => void;
@@ -84,9 +85,13 @@ export default function ProjectDeck({ onInfo }: Props) {
               <div className="relative flex h-full w-full flex-col items-center justify-between p-4">
                 {/* Project title and logo */}
                 <div className="flex w-full flex-1 flex-col rounded">
-                  <h3 className="text-center text-[11px] font-semibold tracking-wide text-white">
-                    {card.title}
-                  </h3>
+                  <div className="flex flex-col items-center gap-1">
+                    <h3 className="text-center text-[11px] font-semibold tracking-wide text-white">
+                      {card.title}
+                    </h3>
+
+                    <ProjectStatus status={card.status} />
+                  </div>
 
                   <div className="flex flex-1 items-center justify-center">
                     <img

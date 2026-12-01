@@ -2,11 +2,18 @@ export type ProjectTheme = "link-1" | "link-2" | "link-3";
 
 export type ProjectCategory = "client" | "personal" | "school";
 
+export type ProjectStatus =
+  | "in-progress"
+  | "completed"
+  | "maintained"
+  | "prototype";
+
 export type Project = {
   id: number;
   title: string;
   category: ProjectCategory;
   theme: ProjectTheme;
+  status: ProjectStatus;
 
   logoSrc: string;
   logoAlt: string;
@@ -40,6 +47,7 @@ export const projects: readonly Project[] = [
     title: "Rainydays",
     category: "school",
     theme: "link-1",
+    status: "completed",
 
     shortDescription:
       "A responsive storefront for outdoor jackets, built as an early HTML and CSS course assignment with focus on layout, structure, and clear product presentation.",
@@ -87,7 +95,7 @@ export const projects: readonly Project[] = [
     title: "Community Science Museum",
     category: "school",
     theme: "link-3",
-
+    status: "completed",
     shortDescription:
       "A responsive museum website focused on accessibility, navigation, and presenting educational content clearly for families and young visitors.",
 
@@ -134,7 +142,7 @@ export const projects: readonly Project[] = [
     title: "Adventurer’s Alehouse",
     category: "school",
     theme: "link-2",
-
+    status: "completed",
     shortDescription:
       "Adventurer’s Alehouse is a themed blog-style website inspired by fantasy taverns, tabletop roleplaying, and D&D-style storytelling.",
 
@@ -180,6 +188,7 @@ export const projects: readonly Project[] = [
     id: 4,
     title: "Auction House",
     category: "school",
+    status: "completed",
     theme: "link-3",
 
     shortDescription:
@@ -232,6 +241,7 @@ export const projects: readonly Project[] = [
     id: 5,
     title: "Holidaze",
     category: "school",
+    status: "completed",
     theme: "link-1",
 
     shortDescription:
