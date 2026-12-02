@@ -294,4 +294,76 @@ export const projects: readonly Project[] = [
       "What I would improve next:\n" +
       "If I continued improving Holidaze, I would add stronger automated tests for booking and manager flows, refine loading and empty states, improve accessibility testing, and polish the calendar interaction further.",
   },
+  {
+    id: 6,
+    title: "DoneDish",
+    category: "personal",
+    status: "in-progress",
+    theme: "link-2",
+
+    shortDescription:
+      "A bilingual meal-planning PWA designed to reduce everyday decision fatigue through weekly meal planning, recipe management, and automated shopping lists.",
+
+    imageSrc: "/assets/logo-donedish.svg",
+    imageAlt: "DoneDish application logo",
+    imageCaption:
+      "DoneDish — a digital meal-planning solution designed to simplify everyday family life.",
+
+    logoSrc: "/assets/logo-donedish.svg",
+    logoAlt: "DoneDish logo",
+
+    bg: DECK_CARD_BG,
+
+    transform: "translate-x-[0px] rotate-[0deg]",
+    mobileTransform:
+      "max-[900px]:translate-x-0 max-[900px]:translate-y-0 max-[900px]:rotate-0",
+
+    z: "z-10",
+    origin: "origin-bottom-center",
+
+    liveUrl: "https://app.donedish.net/",
+
+    infoTitle: "DoneDish — More evening. Less planning.",
+    infoContent:
+      "DoneDish is a collaborative product designed to reduce the time, effort, and decision fatigue associated with everyday meal planning. The application brings weekly dinner planning, recipes, and shopping lists together in a single mobile-focused progressive web app.\n\n" +
+      "The problem:\n" +
+      "For many families, deciding what to cook is a recurring source of stress. DoneDish aims to simplify this process, reduce the mental workload of household planning, and give users more time for everyday life.\n\n" +
+      "Product validation:\n" +
+      "The concept was shaped through surveys and interviews with potential users. The findings helped identify time pressure and meal-related decision fatigue as central problems worth addressing.\n\n" +
+      "My role:\n" +
+      "I am responsible for frontend development, user experience, interface design, and frontend integration with the backend API. The product is developed in collaboration with a backend developer, allowing us to maintain a clear separation of responsibilities while working toward a shared product vision.\n\n" +
+      "Implemented features:\n" +
+      "- User registration and authentication through Supabase Auth\n" +
+      "- Terms acceptance and re-consent when terms are updated\n" +
+      "- Weekly meal planner with client-side allergen filtering\n" +
+      "- Automatic shopping list generation and household items\n" +
+      "- Private recipe creation and management\n" +
+      "- Recipe submission, moderation, and administrator approval\n" +
+      "- Ratings and user feedback\n" +
+      "- Administration panel\n" +
+      "- User data export and account deletion supporting GDPR requirements\n" +
+      "- Norwegian and English localization\n" +
+      "- Mobile-focused progressive web application\n\n" +
+      "Frontend technology stack:\n" +
+      "- React 19\n" +
+      "- TypeScript\n" +
+      "- Vite\n" +
+      "- Tailwind CSS 4\n" +
+      "- TanStack Query\n" +
+      "- Zod 4\n" +
+      "- Internationalization (i18n)\n" +
+      "- Vitest\n" +
+      "- Supabase Auth\n" +
+      "- Netlify deployment\n\n" +
+      "Backend architecture:\n" +
+      "The backend is developed by my collaborator using .NET 10, Entity Framework Core, and PostgreSQL hosted on Supabase, with backend deployment on Render.\n\n" +
+      "Technical approach:\n" +
+      "The frontend uses React and TypeScript to support reusable components and predictable data structures. TanStack Query handles server-state management, while Zod provides runtime validation. Internationalization is integrated into the application to support both Norwegian and English users.\n\n" +
+      "Current development:\n" +
+      "DoneDish is publicly deployed and operational. Household sharing has been implemented behind a feature flag and is currently being tested. Payment integration is planned but has not yet been implemented.\n\n" +
+      "Future direction:\n" +
+      "The focus moving forward is to improve the user experience, validate functionality through real-world usage, introduce household collaboration, and continue developing the product into a sustainable service.\n\n" +
+      "Availability:\n" +
+      "The application is publicly accessible, but requires a registered account. The source repository is private.",
+  },
 ];
